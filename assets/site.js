@@ -6,60 +6,80 @@
   const scrollBehavior = () => reducedMotion.matches ? 'auto' : 'smooth';
   const programs = {
     conversation: {
-      goal: 'Conversação', eyebrow: 'CONVERSATION / VOZ, REPERTÓRIO, CONFIANÇA',
+      goal: 'Conversação',
       title: ['Mais do que responder.', 'Saber se expressar.'],
       description: 'Conversas relevantes, prática guiada e atenção ao que faz diferença na sua fala: naturalidade, precisão e a confiança para desenvolver uma ideia.',
       features: ['Temas escolhidos a partir dos seus interesses', 'Vocabulário e gramática em contexto', 'Material de conversação incluído'],
       cta: 'Quero desenvolver minha conversação',
-      label: 'DO CORRETO AO MAIS EXPRESSIVO', basic: 'I think this is a good idea.', divider: 'Uma forma de ampliar a ideia',
-      before: 'From my perspective, this is a ', highlight: 'worthwhile approach.', after: '',
+      label: 'Do correto ao mais expressivo',
+      basic: 'I think this is a good idea.',
+      divider: 'Uma forma de ampliar a ideia',
+      before: 'From my perspective, this is a ',
+      highlight: 'worthwhile approach.',
+      after: '',
       translation: 'Na minha perspectiva, essa é uma abordagem que vale a pena.',
       context: 'Quando usar: ao apresentar uma opinião e avaliar uma proposta. A melhor escolha depende do contexto e do seu tom.',
       note: 'Um exemplo do repertório que você pode construir.'
     },
     business: {
-      goal: 'Business English', eyebrow: 'Business English & Finanças',
+      goal: 'Business English',
       title: ['Da análise à recomendação.'],
       description: 'Treine como explicar o que mudou nos números, responder a perguntas sobre sua análise e propor o próximo passo com clareza.',
       features: ['Apresentações de resultados e discussões de risco', 'Reuniões, negociações e entrevistas em inglês', 'Vocabulário de negócios e finanças aplicado ao seu trabalho'],
       cta: 'Conversar sobre Business English',
-      label: 'Em uma reunião de resultados', basic: 'Margins are down.', divider: 'Explique a causa e indique o próximo passo',
-      before: 'Higher input costs put pressure on margins. ', highlight: 'I’d review our pricing assumptions before the next forecast.', after: '',
+      label: 'Em uma reunião de resultados',
+      basic: 'Margins are down.',
+      divider: 'Explique a causa e indique o próximo passo',
+      before: 'Higher input costs put pressure on margins. ',
+      highlight: 'I’d review our pricing assumptions before the next forecast.',
+      after: '',
       translation: 'O aumento nos custos dos insumos pressionou as margens. Eu revisaria nossas premissas de preços antes da próxima projeção.',
       context: 'Use uma estrutura assim para conectar o dado observado, a causa e a sua recomendação.'
     },
     ielts: {
-      goal: 'IELTS', eyebrow: 'IELTS / PREPARAÇÃO COM DIREÇÃO',
+      goal: 'IELTS',
       title: ['Uma meta clara.', 'Uma preparação individual.'],
       description: 'Prática de linguagem e comunicação orientada ao IELTS, com atenção ao seu ponto de partida e ao que você precisa desenvolver para a prova.',
       features: ['Prática de compreensão e produção em inglês', 'Organização de ideias no speaking e no writing', 'Conteúdo alinhado ao seu objetivo'],
       cta: 'Conversar sobre minha preparação',
-      label: 'DESENVOLVA SUA RESPOSTA', basic: 'Technology is useful.', divider: 'Acrescente uma ideia concreta',
-      before: 'One of the main benefits of technology is that it ', highlight: 'makes information more accessible.', after: '',
+      label: 'Desenvolva sua resposta',
+      basic: 'Technology is useful.',
+      divider: 'Acrescente uma ideia concreta',
+      before: 'One of the main benefits of technology is that it ',
+      highlight: 'makes information more accessible.',
+      after: '',
       translation: 'Um dos principais benefícios da tecnologia é tornar a informação mais acessível.',
       context: 'Na prática: desenvolva sua opinião com uma razão ou um exemplo. Vocabulário sofisticado funciona melhor quando ajuda a comunicar a ideia.',
       note: 'Exemplo de linguagem; não é uma resposta oficial do exame.'
     },
     toefl: {
-      goal: 'TOEFL', eyebrow: 'TOEFL / INGLÊS ACADÊMICO EM FOCO',
+      goal: 'TOEFL',
       title: ['Prepare seu inglês', 'para o próximo desafio.'],
       description: 'Estudo direcionado para quem precisa comprovar o inglês em contextos acadêmicos. O trabalho acompanha suas necessidades de compreensão e expressão.',
       features: ['Vocabulário e comunicação acadêmica', 'Clareza para resumir e relacionar ideias', 'Preparação ajustada ao seu nível'],
       cta: 'Quero me preparar para o TOEFL',
-      label: 'CONECTE AS IDEIAS', basic: 'The author says something different.', divider: 'Expresse a relação com precisão',
-      before: "The author's argument ", highlight: 'contrasts with', after: ' the explanation presented in the lecture.',
+      label: 'Conecte as ideias',
+      basic: 'The author says something different.',
+      divider: 'Expresse a relação com precisão',
+      before: "The author's argument ",
+      highlight: 'contrasts with',
+      after: ' the explanation presented in the lecture.',
       translation: 'O argumento do autor contrasta com a explicação apresentada na palestra.',
       context: 'Quando usar: ao comparar duas fontes que apresentam ideias diferentes. Identifique primeiro a relação entre elas.',
       note: 'Exemplo de linguagem acadêmica; não é uma questão oficial.'
     },
     cambridge: {
-      goal: 'Cambridge', eyebrow: 'CAMBRIDGE / PRECISÃO E NATURALIDADE',
+      goal: 'Cambridge',
       title: ['Preparação com experiência', 'de examinador.'],
       description: 'Preparação para FCE, CAE e CPE com Rodrigo, ex-examinador Cambridge. Um trabalho individual para desenvolver linguagem e comunicação com consistência.',
       features: ['B2 First, C1 Advanced e C2 Proficiency', 'Repertório gramatical aplicado à comunicação', 'Atenção à clareza e à naturalidade das respostas'],
       cta: 'Conversar sobre meu exame Cambridge',
-      label: 'ESTRUTURA COM INTENÇÃO', basic: 'I had never felt so confident.', divider: 'Uma inversão para dar ênfase',
-      before: '', highlight: 'Never had I felt', after: ' so confident speaking English.',
+      label: 'Estrutura com intenção',
+      basic: 'I had never felt so confident.',
+      divider: 'Uma inversão para dar ênfase',
+      before: '',
+      highlight: 'Never had I felt',
+      after: ' so confident speaking English.',
       translation: 'Nunca antes eu havia me sentido tão confiante falando inglês.',
       context: 'Como funciona: com “never” no início, o auxiliar vem antes do sujeito. É uma escolha enfática, mais marcada do que a ordem comum.',
       note: 'Use a estrutura quando a ênfase fizer sentido.'
@@ -109,7 +129,6 @@
       if (selected && focusTab) tab.focus({ preventScroll: true });
     });
     $('program-panel').setAttribute('aria-labelledby', 'tab-' + key);
-    $('program-eyebrow').textContent = data.eyebrow;
     $('program-title').textContent = data.title.join(' ');
     $('program-description').textContent = data.description;
     const features = data.features.map(text => {
@@ -190,10 +209,12 @@
 
   const videoDialog = $('video-dialog');
   const menuDialog = $('menu-dialog');
+  const proofDialog = $('proof-dialog');
   let videoTrigger;
+  let proofTrigger;
   let resumeMusic = false;
   function syncModalState() {
-    document.body.classList.toggle('modal-open', videoDialog.open || menuDialog.open);
+    document.body.classList.toggle('modal-open', videoDialog.open || menuDialog.open || Boolean(proofDialog && proofDialog.open));
   }
   document.querySelectorAll('[data-video]').forEach(link => link.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0 || typeof videoDialog.showModal !== 'function') return;
@@ -231,6 +252,25 @@
     if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
   }
   videoDialog.addEventListener('click', event => closeOnBackdrop(videoDialog, event));
+  if (proofDialog) {
+    document.querySelectorAll('[data-proof-open]').forEach(trigger => trigger.addEventListener('click', event => {
+      if (typeof proofDialog.showModal !== 'function') {
+        window.open('assets/comprovacao-cambridge-ce90aj.png', '_blank', 'noopener,noreferrer');
+        return;
+      }
+      event.preventDefault();
+      if (proofDialog.open) return;
+      proofTrigger = trigger;
+      proofDialog.showModal();
+      syncModalState();
+    }));
+    $('proof-close').addEventListener('click', () => proofDialog.close());
+    proofDialog.addEventListener('click', event => closeOnBackdrop(proofDialog, event));
+    proofDialog.addEventListener('close', () => {
+      syncModalState();
+      proofTrigger?.focus({ preventScroll: true });
+    });
+  }
   $('menu-toggle').addEventListener('click', () => {
     if (typeof menuDialog.showModal !== 'function' || menuDialog.open) return;
     menuDialog.showModal();
@@ -260,7 +300,7 @@
   const cards = Array.from(rail.querySelectorAll('.testimonial-card'));
   function carouselMetrics() {
     const cardWidth = cards[0].getBoundingClientRect().width;
-    const gap = parseFloat(getComputedStyle(rail).columnGap) || 23;
+    const gap = parseFloat(getComputedStyle(rail).columnGap) || 20;
     const step = cardWidth + gap;
     const visible = Math.max(1, Math.floor((rail.clientWidth + gap + 2) / step));
     const start = Math.min(cards.length - visible, Math.max(0, Math.round(rail.scrollLeft / step)));
@@ -270,7 +310,7 @@
     const { visible, start } = carouselMetrics();
     const first = String(start + 1).padStart(2, '0');
     const last = String(Math.min(cards.length, start + visible)).padStart(2, '0');
-    $('testimonial-count').textContent = (visible === 1 ? first : first + '–' + last) + ' / 06';
+    $('testimonial-count').textContent = (visible === 1 ? first : first + ' a ' + last) + ' de 06';
     $('testimonial-prev').disabled = rail.scrollLeft < 2;
     $('testimonial-next').disabled = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 3;
   }
@@ -310,7 +350,9 @@
 
   let scrollFrame = false;
   function updateProgress() {
-    document.documentElement.style.setProperty('--header-height', $('header').offsetHeight + 'px');
+    const header = $('header');
+    document.documentElement.style.setProperty('--header-height', header.offsetHeight + 'px');
+    header.classList.toggle('is-scrolled', window.scrollY > 36);
     const total = document.documentElement.scrollHeight - window.innerHeight;
     const fraction = total > 0 ? Math.min(1, Math.max(0, window.scrollY / total)) : 0;
     $('reading-progress').style.transform = 'scaleX(' + fraction + ')';
